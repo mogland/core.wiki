@@ -42,3 +42,17 @@ SUM:                           182           1073            183           9137
 使用的是mysql作为数据载体，原本想用的是mongodb，对比mysql与mongodb，个人认为mongodb会让整体数据结构和速度更快更好
 
 Here is the issue: https://github.com/wibus-wee/GS-server/issues/5
+
+## Goals
+
+- [ ]  Mongodb
+- [ ]  自动验证传入参数
+- [ ]  自动转换传入参数
+- [ ]  自动生成 API 文档
+- [ ]  自动生成 API 接口调用
+- [ ]  识别环境（prod 生产, dev 预发, local 本地开发, ..）
+- [ ]  自动加载环境变量
+- [ ]  热重载（HMR）
+- [ ]  API 版本管理（URL 方式）
+- [ ]  单元测试
+- [ ]  E2E 测试
