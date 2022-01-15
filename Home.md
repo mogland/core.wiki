@@ -1,6 +1,6 @@
 Welcome to the GS-server wiki!
 
-## 关于`G·Space`
+## 关于G·Space
 
 G·Space 是新一代的博客系统，采用前后端分离架构编写，前端主要由[@沐云湘夕](https://github.com/MYXXTS)编写，后端主要由[@Wibus](https://github.com/wibus-wee)编写
 
@@ -20,3 +20,7 @@ G·Space 是新一代的博客系统，采用前后端分离架构编写，前�
 ## Reference
 
 此项目参考了[mx-space/server-next](https://github.com/mx-space/server-next)
+
+## 许可
+
+此项目 GPLv3 授权开源，使用此项目进行的二次创作或者衍生项目也必须开源。
