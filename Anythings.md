@@ -71,6 +71,8 @@ axios(config)
 
 **第三点**：发起请求前**建议获取**`ipAddress`, `userAgent`并将其填入POST表单 以提高后端响应速度，但此受限于访客方面问题。你也**可以选择不获取**，让后端来获取此次请求的IP与user agent，但是会增加后端响应速度，此速度受限于服务器方面（~~但我绝对不会告诉你是我后端写的烂~~）
 
+示例代码：
+
 ```js
 var axios = require('axios');
 var qs = require('qs');
