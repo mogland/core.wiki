@@ -37,7 +37,7 @@ axios(config)
 
 ```
 
-### Login User
+### Login 登录
 
 接口地址：`{{API}}/auth/login`
 
@@ -52,25 +52,23 @@ POST 请求体：
 
 这个接口将会返回一个`access_token`, 其格式受到server端jwtToken字段影响（位于configs.ts）. 你需要保存好此accessToken，在后续的操作中需要用到
 
-### 验证登录 Profile
+### Profile 获取用户信息
 
-通过获取profile接口，可以验证是否登录/密钥是否过期
+~~可以验证是否登录/密钥是否过期~~ (已不支持此功能)
+
+通过获取profile接口，可以获取用户的基本信息
 
 接口地址：`{{API}}/profile`
 
 请求方式：`GET`
 
-请求参数：
-
-|KEY|VALUE|DESCRIPTION|
-|:--|:--|:--|
-|user|master|根据user表中进行查看|
+请求参数：none
 
 返回示例：
 
 ```json
 {
-    "id": 2,
+    "uuid": '16a7c316-294a-450f-96cc-c01315adcfef',
     "name": "master",
     "lovename": "master",
     "description": "master",
@@ -82,4 +80,50 @@ POST 请求体：
 }
 ```
 
-返回错误将会是 403 状态
+> Profile 的返回 id 字段从 dada8c2 后开始变化为 uuid
+
+由于profile获取的范围是被写死的，也就是在数据库中第一个用户（目前gSpace没有设计多用户功能）所以无论create多少行，始终获取的都是第一个用户
+
+### Profile 修改用户信息
+
+接口地址：`{{API}}/profile`
+
+请求方式：`POST`
+
+请求参数：
+
+| KEY         | VALUE        | DESCRIPTION            |
+| :---------- | :----------- | :--------------------- |
+| name        | wibus-wee    | 用户名，登录时用的名字 |
+| lovename    | Wibus        | 昵称，前端显示的名字   |
+| description | i'm....wibus | 个人描述               |
+| email       | wibus@qq.com | 邮箱                   |
+| avatar      | xxx.jpg      | 头像                   |
+| QQ          | 123123123    | QQ号                   |
+
+
+### 检测密钥可用性
+
+接口地址：`{{API}}/super/ping`
+
+请求方式：`GET`
+
+请求参数：请求头中加入`Authorization`参数（在上面有写）
+
+请求成功：
+
+```json
+{
+  "status": 200,
+  "message": "The key effective",
+  "url": "/api/v1/super/ping"
+}
+```
+
+请求失败将会返回 403
+
+## 获取数目信息
+
+这是用来获取：总评论数、未审阅评论数、总朋友、未通过的朋友、总页面、总文章、总分类的
+
+接口地址：`{{API}}/stats`
