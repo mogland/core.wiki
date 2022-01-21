@@ -59,11 +59,7 @@ axios(config)
 });
 ```
 
-## 3 /ping 接口
-
-通过 `/ping`，若服务有效，可返回**pong**
-
-## 4 Comments 接口
+## 3 Comments 接口
 
 在前端处理中，若非**主人驾到**，在POST请求中需要将isOwner字段设置为1。这是第一层防护冒充主人的评论；第二层将会出现在在先前*2 headers的设置*中，通过Token验证，再来防护主人评论
 
@@ -108,3 +104,11 @@ axios(config)
   console.log(error);
 });
 ```
+
+## 4 前端URL设计
+
+前端部分需要设计以下的URL：
+
+- `{{URL}}/post/:slug` --> 不建议访问重定向
+- `{{URL}}/page/:slug` --> 访问后可重定向至 `{{URL}}/:slug`
+- `{{URL}}/category/:slug`
