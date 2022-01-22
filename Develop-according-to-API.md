@@ -1,6 +1,10 @@
-此页面是介绍GS-server的各种接口&规范的，用于开发衍生项目
+此页面已停用，目前正在使用Swagger作为接口文档
 
-This page introduces various interfaces & specifications of GS-Server for developing derivative projects
+~~此页面是介绍GS-server的各种接口&规范的，用于开发衍生项目~~
+
+~~This page introduces various interfaces & specifications of GS-Server for developing derivative projects~~
+
+---
 
 ## 基本链接 (Base URL)
 
