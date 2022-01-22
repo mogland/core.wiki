@@ -36,16 +36,8 @@
 
 5. `pnpm build` 编译后端
 
-5. `pnpm run prod:pm2` 启动程序
+5. `pnpm prod:pm2` 启动程序
 
-6. 接下来你只需要访问你的域名:端口（如果没有改的话就是3000）就能访问到了
-
-## 开发
-
-```bash
-pnpm i
-pnpm start:dev # 第一种（推荐）
-pnpm start:debug # 第二种
-```
+6. 接下来你只需要访问你的域名:端口就能访问到了
 
 
