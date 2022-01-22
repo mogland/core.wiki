@@ -107,8 +107,8 @@ axios(config)
 
 ## 4 前端URL设计
 
-前端部分需要设计以下的URL：
+为了不同端之间有一个良好的交互，前端部分需要(must)设计/支持以下的URL：
 
-- `{{URL}}/post/:slug` --> 不建议访问重定向
-- `{{URL}}/page/:slug` --> 访问后可重定向至 `{{URL}}/:slug`
-- `{{URL}}/category/:slug`
+- `{{URL}}/post/:path` --> 访问某篇文章，`:path` 为文章的path
+- `{{URL}}/page/:path` --> 访问某个页面，访问后可重定向至 `{{URL}}/:path`
+- `{{URL}}/category/:slug` --> 查找某个分类
