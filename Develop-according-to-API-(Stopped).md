@@ -1,5 +1,9 @@
 **此页面已停用，目前正在使用Swagger作为接口文档**
 
+**你可以使用Swagger UI，载入远程json文件获取全部接口**
+
+json：https://gs-admin.vercel.app/api-docs-json
+
 ~~此页面是介绍GS-server的各种接口&规范的，用于开发衍生项目~~
 
 ~~This page introduces various interfaces & specifications of GS-Server for developing derivative projects~~
