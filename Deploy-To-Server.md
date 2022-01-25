@@ -5,7 +5,7 @@
 - [X] pnpm (use `npm i -g pnpm` to install pnpm)
 - [X] pm2 (use `npm install -g pm2` to install pm2)
 
-## 开始部署
+## 开始部署(正常方式)
 
 1. 克隆或下载本项目到某一个目录（建议为`~`，方便操作）
 
@@ -41,3 +41,6 @@
 6. 接下来你只需要访问你的域名:端口就能访问到了
 
 
+## Vercel Serverless部署
+
+等待编写...
