@@ -2,7 +2,7 @@
 
 **你可以使用Swagger UI，载入远程json文件获取全部接口**
 
-json：https://gs-admin.vercel.app/api-docs-json
+json：https://gs-server.vercel.app/api-docs-json
 
 ~~此页面是介绍GS-server的各种接口&规范的，用于开发衍生项目~~
 
